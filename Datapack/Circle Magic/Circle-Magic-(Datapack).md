@@ -2,7 +2,7 @@
 Circle Magic in Enchanted (at least on the datapack side) has two major components; **Rite JSON** and **Shapes**. The former defines the inputs of a rite and the latter defines a pattern blocks can be in, which is used in the requirements of a rite JSON.
 
 ## Rite JSONs
-As mentioned above, the Rite JSON specifies a type of rite with inputs, and a result, the only thing you need to create a rite will be the Rite JSON. In the example this example we construct a "crafting rite" which creates an item. All rite JSONs should be placed in `data/YOUR_NAMESPACE/enchanted/circle_magic/rite/myrite.json`.
+As mentioned above, the Rite JSON specifies a type of rite with inputs, and a result, the only thing you need to create a rite will be the Rite JSON. In this example we construct a "crafting rite" which creates an item. All rite JSONs should be placed in `data/YOUR_NAMESPACE/enchanted/circle_magic/rite/myrite.json`.
 
 ### Item Inputs (Mandatory)
 Input items are a **requirement** for a rite, chalk won't be able to match to the rite if there aren't any. Item inputs are specified in the `items` array, if any data components are provided, **partial matching** will be used, meaning the specified components must match, but other components are ignored. In this example, the broom MUST be called `hi`, but other components like enchantments are ignored.
@@ -20,7 +20,7 @@ A shape is a pattern for blocks (e.g. a circle) used for further matching in rit
 ```json
 "shapes": {
     "enchanted:small_circle": "enchanted:ritual_chalk",
-    "enchanted:medium_circle": "enchanted:medium_circle"
+    "enchanted:medium_circle": "enchanted:ritual_chalk"
 }
 ```
 ### Entity Inputs (Optional)
