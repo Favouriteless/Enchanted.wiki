@@ -81,12 +81,15 @@ A shape JSON is (thankfully) much simpler than a Rite JSON and just has to speci
 ```json
 [
   "  XXX  ",
-  " X   X ",
-  "X     X",
-  "X     X",
-  "X     X",
-  " X   X ",
+  " XOOOX ",
+  "XOOOOOX",
+  "XOOOOOX",
+  "XOOOOOX",
+  " XOOOX ",
   "  XXX  "
 ]
 ```
-This is the Shape JSON for `enchanted:small_circle`. An X means a block is present in that position, a space means there is no block. All shapes must be **square** and of an **odd width**. It is also recommended that shapes have 4-way symmetry as chalk doesn't try to rotate them when matching.
+This is the Shape JSON for `enchanted:small_circle`. An `X` means a block is present in that position, an `O` is an [Interior Point](#interior-points) and a space means there is no block. All shapes must be **square** and of an **odd width**. It is also recommended that shapes have 4-way symmetry as chalk doesn't try to rotate them when matching.
+
+### Interior Points
+Shapes have a list of "interior" points which define the blocks which count as "inside" the circle. This is rarely used but some rite factories such as `enchanted:transpose_blocks` might want this.
