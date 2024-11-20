@@ -186,8 +186,8 @@ Creates a circle talisman containing the chalk circles used to cast the rite and
 # Miscellaneous or Special
 Miscellaneous or special factories are for rites which don't fit under the other categories, most of these are aimed towards pack devs or are used for oddball rites.
 
-## Command
-The `enchanted:command` factory allows you to run lists of commands in sequence with a delay between them. You can do a lot with this but if you're making a lot of these it is recommended to just make an add-on mod instead.
+## Command (`enchanted:command`)
+Allows you to run lists of commands in sequence with a delay between them. You can do a lot with this but if you're making a lot of these it is recommended to just make an add-on mod instead.
 
 ### commands (String array array, mandatory)
 An array of string arrays specifying the commands to run at each step. Using `@target` in a command will replace it with the player the rite is targetting, `@caster` will be replaced with the player casting the rite.
