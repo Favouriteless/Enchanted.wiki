@@ -163,13 +163,13 @@ The chance for any given bonemealable block to actually be bonemealed. Defaults 
 ## Blight (`enchanted:blight`)
 Kill the area around the rite, giving random negative effects to entities and turning villagers into zombies. Blocks with the `enchanted:blight_decayable_blocks` tag will decay into random blocks from the `enchanted:blight_decay_blocks` tag while blocks with the `enchanted:blight_decayable_plants` tag will decay into dead shrubs. Random effects will be picked from the `enchanted:blight_effects` tag.
 
-## radius (Integer, mandatory)
+### radius (Integer, mandatory)
 The radius the rite should work in.
 
-## decay_chance (Double, optional)
+### decay_chance (Double, optional)
 The chance for any given decayable bock to decay. Defaults to 0.3.
 
-## zombie_chance (Double, optional)
+### zombie_chance (Double, optional)
 The chance for any given villager to get zombified. Defaults to 0.3.
 
 # Binding
