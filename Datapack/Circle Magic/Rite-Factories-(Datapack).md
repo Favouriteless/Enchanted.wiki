@@ -145,10 +145,10 @@ Summons lightning around the target location and sets the level's weather to thu
 
 Creates a forest around the circle using a given sapling.
 
-## radius (Integer, mandatory)
+### radius (Integer, mandatory)
 The radius of the forest created.
 
-## spacing (Integer, mandatory)
+### spacing (Integer, mandatory)
 The average space in blocks between each tree. Trees will have some random variation based on this distance too.
 
 ## Fertility (`enchanted:fertility`)
