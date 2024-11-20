@@ -39,13 +39,13 @@ A rite can also specify an altar power requirement. The `power` field (defaults 
 "tick_power": 20
 ```
 
-### Weather
+### Weather (Optional)
 Rites can specify a certain weather condition as a requirement. Currently, the types Enchanted allows `clear`, `raining` and `thundering`.
 ```json
 "weather": "thundering"
 ```
 
-### Time Range
+### Time Range (Optional)
 Including a time range means the rite will only work between the given times (a day is 24000 ticks long). For example, a rite to run at night time could use the range `[13000, 23000]`
 ```json
 "time": [13000, 23000]
