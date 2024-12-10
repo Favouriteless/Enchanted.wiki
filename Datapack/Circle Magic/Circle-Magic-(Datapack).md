@@ -74,7 +74,7 @@ If you put all of the above sections together, you get the following Rite JSON:
     ],
     "shapes": {
         "enchanted:small_circle": "enchanted:ritual_chalk",
-        "enchanted:medium_circle": "enchanted:medium_circle"
+        "enchanted:medium_circle": "enchanted:ritual_chalk"
     },
     "entities": {
         "minecraft:pig": 2
