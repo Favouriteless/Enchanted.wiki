@@ -14,10 +14,9 @@ All you have to do to create a new provider is create a single JSON file in the 
 <details>
 <summary>Block</summary>
 
-`data/YOUR_NAMESPACE/enchanted/altar/block/PROVIDER_NAME.json`
+`data/BLOCK_NAMESPACE/enchanted/altar/block/BLOCK_PATH.json`
 ```json
 {
-  "block": "enchanted:belladonna",
   "power": 4,
   "limit": 20
 }
@@ -26,10 +25,9 @@ All you have to do to create a new provider is create a single JSON file in the 
 <details>
 <summary>Tag</summary>
 
-`data/YOUR_NAMESPACE/enchanted/altar/tag/PROVIDER_NAME.json`
+`data/TAG_NAMESPACE/enchanted/altar/tag/TAG_PATH.json`
 ```json
 {
-  "tag": "enchanted:leaves",
   "power": 3,
   "limit": 100
 }
