@@ -24,11 +24,9 @@ A shape is a pattern for blocks (e.g. a circle) used for further matching in rit
 }
 ```
 ### Entity Inputs (Optional)
-Entities can also be added as inputs, but they aren't as specific as items or shapes. The `entities` object allows you to specify an EntityType id (key) and a count (value). For example, the below example requires two pigs.
+Entities can also be added as inputs, but they aren't as specific as items or shapes. The `entities` array allows you to specify a list of EntityType IDs. For example, the below example requires a pig.
 ```json
-"entities": {
-    "minecraft:pig": 2
-}
+"entities": ["minecraft:pig"]
 ```
 ### Power and Tick Power (Optional)
 A rite can also specify an altar power requirement. The `power` field (defaults to 0) is used to specify an immediate, up-front power cost, while the `tick_power` field is used to specify an amount of power the rite consumes every tick, before running it's tick function. 
@@ -76,9 +74,7 @@ If you put all of the above sections together, you get the following Rite JSON:
         "enchanted:small_circle": "enchanted:ritual_chalk",
         "enchanted:medium_circle": "enchanted:ritual_chalk"
     },
-    "entities": {
-        "minecraft:pig": 2
-    },
+    "entities": ["minecraft:pig"],
     "power": 2000,
     "weather": "thundering",
     "time": [13000, 23000],
@@ -88,7 +84,7 @@ If you put all of the above sections together, you get the following Rite JSON:
     }
 }
 ```
-This JSON will create a rite which requires throwing a broom named `hi` and a flying ointment into a small and medium circle made from white chalk with two pigs and 2000 altar power. The rite must be performed at night in thundering weather. If those conditions are met it will create a CreateItemRite to spawn an enchanted broomstick.
+This JSON will create a rite which requires throwing a broom named `hi` and a flying ointment into a small and medium circle made from white chalk with a pig and 2000 altar power. The rite must be performed at night in thundering weather. If those conditions are met it will create a CreateItemRite to spawn an enchanted broomstick.
 
 ## Shape JSONs
 A shape JSON is (thankfully) much simpler than a Rite JSON and just has to specify a single array of strings to form a pattern. Shape JSONs should be located in `data/YOUR_NAMESPACE/enchanted/circle_magic/shape/myshape.json`
