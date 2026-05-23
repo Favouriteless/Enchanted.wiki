@@ -9,7 +9,7 @@ First, add the maven repository to your `build.gradle` file.
 repositories {
 	maven {
 		name = 'Favouriteless Maven'
-		url 'https://maven.favouriteless.net/releases'
+		url 'https://maven.favouriteless.dev/releases'
 	}
 }
 ```
